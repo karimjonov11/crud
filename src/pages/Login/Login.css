@@ -1,0 +1,117 @@
+.LoginPage{
+    width: 100%;
+    height: 100vh;
+    background-color: #ffba25;
+    position: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.LoginPage form{
+    width: 475px;
+    height: 580px;
+    border-radius: 20px;
+    background-color: #FFFFFF;
+    border-radius: 20px ;
+    padding-left:50px;
+    padding-top: 50px;
+    padding-right: 50px;
+    display: block;    
+}
+h3{
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 26px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    margin-bottom: 30px;
+}
+.header{
+    text-align: center;
+}
+.fontmin{
+    font-family: Montserrat;
+font-weight: 400;
+font-style: Regular;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+form input{
+    height: 40px;
+    border-radius:5px;
+    border: none;
+    padding: 5px 10px ;
+    background-color: red;
+    border: 1px solid #C4C4C4;
+    padding: 5px 135px 5px 20px;
+}
+form input::placeholder{
+    font-family: Montserrat;
+    color: #C4C4C4;
+}
+form button{
+    text-align: center;
+    background-color: #FEAF00;
+    border: none;
+    padding: 16px 160px 14px 140px;
+    border-radius: 5px;
+    padding-right: 175px;
+    
+
+}
+.loginbtn{
+    font-family: Montserrat;
+    font-weight: 400;
+    font-style: Medium;
+    font-size: 15px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+}
+p{
+    color: #6C6C6C;
+    font-family: Montserrat;
+font-weight: 400;
+font-style: Medium;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+.signin{
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    border-left:5px solid #ffba25 ;
+    padding-left: 10px;
+
+}
+p a{
+    color: #FEAF00;
+}
+@media (max-width: 480px), (height: 800px) {
+    .LoginPage form {
+        width: 90%;
+        padding: 20px;
+        border-radius: 15px;
+    }
+
+    .LoginPage h1 {
+        font-size: 24px;
+    }
+
+    form input, form button {
+        height: 45px;
+        font-size: 16px;
+    }
+
+    p {
+        font-size: 14px;
+    }
+}

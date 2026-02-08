@@ -1,0 +1,156 @@
+.header2{
+    width: 1228.5px;
+    height: 60px;
+    display: flex;
+    justify-content: space-between;
+    padding:0 40px ;
+    align-items: center;
+}
+.header2 div{
+    display: flex;
+}
+.header2 div input{
+    width: 252px;
+    height: 37px;
+    border: 1px solid rgb(202, 202, 202);
+    border-radius: 10px;
+    padding: 7px;
+}
+.student1{
+    width: 275px;
+    height: 167px;
+    border-radius: 8px;
+    background-color: #bae2fe;
+    padding: 10px;
+}
+.img8{
+    width: 17px;
+    height: 20px;
+    margin-top: 10px;
+    margin-left: 20px;
+    margin-right: 10px;
+}
+.student1 p{
+    font-family: Montserrat;
+    font-weight: 400;
+    font-style: Medium;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #6C6C6C;
+}
+.studentcon{
+    display: flex;
+    gap: 20px;
+    padding: 30px 0 0 30px;
+}
+.student1 img{
+    border-radius: 0px;
+}
+.student1 .num1{
+    font-family: Montserrat;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #000000;
+    margin-left: 200px;
+    margin-top: 60px;
+}
+
+.student2{
+    width: 275px;
+    height: 167px;
+    border-radius: 8px;
+    background-color: #FEF6FB;
+    padding: 10px;
+}
+.student2 p{
+    font-family: Montserrat;
+    font-weight: 400;
+    font-style: Medium;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #6C6C6C;
+}
+
+.student2 img{
+    border-radius: 0px;
+}
+.student2 .num2{
+    font-family: Montserrat;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #000000;
+    margin-left: 200px;
+    margin-top: 60px;
+}
+.student3{
+    width: 275px;
+    height: 167px;
+    border-radius: 8px;
+    background-color: #FEFBEC;
+    padding: 10px;
+}
+.student3 p{
+    font-family: Montserrat;
+    font-weight: 400;
+    font-style: Medium;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #6C6C6C;
+}
+
+.student3 img{
+    border-radius: 0px;
+}
+.student3 .num3{
+    font-family: Montserrat;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #000000;
+    margin-left: 75px;
+    margin-top: 60px;
+} 
+.student4{
+    width: 275px;
+    height: 167px;
+    border-radius: 8px;
+    background-color: #FEAF00;
+    padding: 10px;
+}
+.student4 p{
+    font-family: Montserrat;
+    font-weight: 400;
+    font-style: Medium;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+}
+
+.student4 img{
+    border-radius: 0px;
+}
+.student4 .num4{
+    font-family: Montserrat;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #000000;
+    margin-left: 230px;
+    margin-top: 60px;
+} 
+
+
